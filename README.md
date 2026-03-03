@@ -12,6 +12,20 @@ PySpark-based machine learning pipeline to predict injury outcomes from NYC moto
 - **Key Predictors:** Person Type (40.5%), Person Sex (32.7%), Ejection Status (8.6%).
 - **Scalability:** Optimal strong scaling found at 50 partitions (28.17s) vs 200 partitions (62.74s) due to lower overhead.
 
+## Dashboards
+
+Dashboard 1:
+https://public.tableau.com/views/BrahmaiahDashboard1/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+Dashboard 2:
+https://public.tableau.com/views/BrahmaiahDashboard2/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+Dashboard 3:
+https://public.tableau.com/views/BrahmaiahDashboard3/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+Dashboard 4:
+https://public.tableau.com/views/BrahmaiahDashboard4/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
 ## How to Run
 
 1. **Install dependencies:**
