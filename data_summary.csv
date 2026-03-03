@@ -1,0 +1,6 @@
+,summary,COLLISION_ID,PERSON_TYPE,PERSON_INJURY,PERSON_AGE,EJECTION,EMOTIONAL_STATUS,BODILY_INJURY,POSITION_IN_VEHICLE,SAFETY_EQUIPMENT,COMPLAINT,PED_ROLE,PERSON_SEX
+0,count,5901072,5901072,5901072,5901072,5901072,5901072,5901072,5901072,5901072,5901072,5901072,5901072
+1,mean,4027965.539037992,,,37.399449286502524,,,,,,,,
+2,stddev,667722.9844825598,,,104.73481022752962,,,,,,,,
+3,min,37,Bicyclist,Injured,-999,Does Not Apply,Apparent Death,Abdomen - Pelvis,"Any person in the rear of a station wagon, pick-up truck, all passengers on a bus, etc",-,Abrasion,Driver,F
+4,max,4881684,Pedestrian,Unspecified,9999,Unknown,Unknown,Unknown,Unknown,Unknown,Whiplash,Witness,Unknown
